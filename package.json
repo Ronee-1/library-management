@@ -1,0 +1,16 @@
+{
+  "name": "library-management",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "clean": "rimraf node_modules packages/*/node_modules"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "concurrently": "^8.2.2",
+    "rimraf": "^5.0.5"
+  }
+}
